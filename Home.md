@@ -19,3 +19,14 @@ We finished the PCB designing and routing of all the schematics required. The fo
 
 Blockly documentation and building application:
 Modules of Speaker, bluetooth and ZigBee were made and we are building C files of all the modules side by side and later we will be mapping C files with XML files.
+
+
+## 20 Jun 2017
+
+PCB status:
+gave the PCBs to the vendor for making
+components list is been made and this is the final list of components needed for MiniBOT
+here is the link for all the components click [here](https://drive.google.com/open?id=0B36bgMzi5bynZjE1TUNYbmg5aTg)
+
+Blockly status:
+blocks are in the ongoing process. Back-end code will be made. front-end is taking time to understand.
